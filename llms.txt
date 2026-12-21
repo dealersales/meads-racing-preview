@@ -1,0 +1,21 @@
+# Meads Racing
+
+> Motocross dealership in Ampthill, Bedfordshire. New and used motocross, enduro and electric bikes, parts, clothing and workshop services.
+
+## Contact
+- Address: Unit B Station Road, Ampthill, Bedfordshire, MK45 2RB
+- Phone: 07359 520354
+- Email: hello@meadsracing.co.uk
+- Viewings: by appointment, Monday to Saturday
+- Legal entity: Meads Electricals & Racing Ltd, company number 14203135
+
+## What we sell
+- Used and new motocross bikes (KTM, Husqvarna, Gas Gas, Honda, Yamaha, Kawasaki, Rieju, GPX Moto)
+- Electric youth bikes (RFN)
+- Parts, clothing and consumables
+
+## Key pages
+- All bikes for sale: https://dealersales.github.io/meads-racing-preview/bikes-for-sale-in-ampthill.html
+- Warranty: https://dealersales.github.io/meads-racing-preview/warranty.html
+- Sell or part-exchange: https://dealersales.github.io/meads-racing-preview/we-buy-bikes.html
+- Contact: https://dealersales.github.io/meads-racing-preview/contact.html
